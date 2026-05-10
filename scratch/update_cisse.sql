@@ -1,0 +1,2 @@
+UPDATE eventic_db.eventic_user SET roles = 'a:2:{i:0;s:13:"ROLE_ATTENDEE";i:1;s:14:"ROLE_ORGANIZER";}' WHERE id = 30;
+INSERT INTO eventic_db.eventic_organizer (user_id, name, slug, email, website, phone, description, created_at, views, showvenuesmap, showfollowers, showreviews) VALUES (30, 'Cisse Ibrahim', 'cisse-ibrahim', 'cisse@example.com', '', '', 'Organizer account for Cisse Ibrahim', NOW(), 0, 1, 1, 1);
